@@ -1,0 +1,20 @@
+.hero-image {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+}
+
+.power-stats {
+  background-color: #f8f9fa;
+  border-radius: 5px;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.hero-card {
+  transition: transform 0.2s;
+}
+
+.hero-card:hover {
+  transform: translateY(-2px);
+}
